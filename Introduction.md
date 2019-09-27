@@ -1,12 +1,10 @@
 # What is 'Rules as Code'?
 
 # Why do we need Rules as Code?
-
-Why should we do this?
  
-Companies and government departments have to continually translate relevant legislation, laws or rules into software and machine consumable languages – code – and this allows them to use digital systems and platforms to automate some of their compliance obligations. For example, banks routinely develop systems which automate or assist with the recording and reporting of large transactions to help them comply with anti money-laundering and counter-terrorism financing laws.
+Our society runs on software, and our laws are written in text. This means that companies and governments have to continually translate relevant legislation, laws or rules into software and machine consumable languages to use software solutions. For example, governments want to be able to automate aspects of their decision making, so they can work more efficiently. Companies want to use digital systems and platforms to automate some of their compliance obligations - for instance, banks routinely develop systems which automate or assist with the recording and reporting of large transactions to help them comply with anti money-laundering and counter-terrorism financing laws.
  
-The private sector is currently investing heavily in regtech because it will save them money by reducing compliance costs. Deloitte Access Economics estimates that Australian federal, state and local government rules and regulations cost $27 billion a year to administer, and $67 billion a year to comply with. So it’s no surprise that the private sector is enthusiastic in looking for new solutions in this space. 
+The private sector is currently investing heavily in regtech because it will save them money by reducing compliance costs. Deloitte Access Economics estimates that - just in Australia - federal, state and local government rules and regulations cost $27 billion a year to administer, and $67 billion a year to comply with. So it’s no surprise that the private sector is enthusiastic in looking for new solutions in this space. 
  
 However, making laws and other rules machine consumable could also be used to deliver a host of benefits for governments and the community.
  
@@ -14,7 +12,7 @@ However, making laws and other rules machine consumable could also be used to de
  
 Firstly, legislation isn’t a scintillating read – it’s drafted for precision of meaning, not readability or accessibility. This means that anyone outside of the legal industry (and many people within it) can find laws difficult to understand. If we publish machine-consumable version of our laws, we can build systems and services to make them easier to understand and apply. 
  
-An excellent example is the ATO’s eTax offering. By coding its taxation rules, the Government has created an easier and more efficient way for us to lodge tax returns, and has even automated certain aspects of the process by enabling ‘prefills’ via integrations with banks and insurers. Also in the world of taxation, the French government has used its coded taxation rules to build a series of ‘simulators’ to help French taxpayers understand how tax laws apply to them. 
+An excellent example is tax lodgement systems, such as the Australian Taxation Office's web-based eTax system. By coding its taxation rules, the Australian Government has created an easier and more efficient way for people to lodge tax returns, and has even automated certain aspects of the process by enabling ‘prefills’ via integrations with banks and insurers. Also in the world of taxation, the French government has used its coded taxation rules to build a series of ‘simulators’ to help French taxpayers understand how tax laws apply to them. 
  
 We can take this approach with other systems and services, and use coded rules to deliver services that are not only faster, but fairer and more transparent. That is, we can use coded rules to build automated or semi-automated systems that deliver a result, an explanation of the rules applied to get to the result, and all inputs and evidence considered. It’s essential that decisions be transparent and explainable, especially for governments, whether those decisions are made by a person or a machine.
  
@@ -22,7 +20,7 @@ We can take this approach with other systems and services, and use coded rules t
  
 Secondly, it would be far more efficient. Currently, we have numerous businesses each coding their own version of the same laws. This creates the risk that translations will be incorrect or misinterpreted. In contrast, a single government-provided and assured translation, made available via Application Programming Interfaces (‘APIs’, which make it possible for machines to speak with one another and transact) would cut down on this needless duplication. Regulators would be able to see the rules being consumed, and the community would have certainty that the rules being used by automated systems were the correct interpretation (or even certified to be correct). A single set of government-assured coded rules would also be a boon to the private sector. They wouldn’t have to devote resources into translating the rules into a form their systems could use - saving money, increasing productivity and profits and, therefore, increasing the tax base. 
  
-What’s more, individuals, small businesses and startups could use the APIs as well, removing expensive barriers to competition and creating a more even playing field. For example, at this year’s GovHack, one team used the eligibility rules from ServiceNSW’s cost of Living Service, coded by the Digital.NSW Rules as Code project, to create an education support tool to guide parents through the available rebates and services from kindergarten to high school. And they did this in a single weekend.  
+What’s more, individuals, small businesses and startups could use the APIs as well, removing expensive barriers to competition and creating a more even playing field.
  
 As a bonus, when the rules or laws change, the code can be amended and the linked systems would be updated automatically. Everyone wins.
  
@@ -43,5 +41,6 @@ Ideally, if dealing with a legislation ruleset, the draft legislation would be p
 Humans still need to be able to read and interpret rules. Further, machines can’t do nuance or interpretation. They only deal with absolutes. The rules we can currently code effectively are prescriptive – black or white, yes or no. Many of our laws are not prescriptive, but require subjective perspectives and nuance, consideration of the various circumstances of the case. That is, we need humans - administrators, regulators, lawyers, judges - to interpret and apply them. 
  
 Even in those scenarios, coded rules can help – by automating the black and white aspects of the question, we can escalate the parts that require nuance for human consideration. 
+
 This will allow us to dedicate our human resources to the difficult and complex work, leaving the process-driven drudgery to our robot friends.
 
