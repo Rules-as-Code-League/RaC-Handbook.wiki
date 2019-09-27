@@ -10,7 +10,7 @@ NSW Rules as Code Showcase (11 April 2019):
 * NSW OpenFisca API source code: http://github.com/digitalnsw/openfisca-nsw   
 * NSW Rules Explorer: http://nsw-rules.herokuapp.com/  
 
-**Australia: **CSIRO Data61 Australia is developing a logic system to turn human-readable text into machine-readable code. 
+****Australia**: **CSIRO Data61 Australia is developing a logic system to turn human-readable text into machine-readable code. 
 
 **Australia:** The Australasian Legal Information Institute (Austlii) has built a rule-base legal inferencing platform called DataLex. They have built a proof-of-concept chatbot that interprets s44 of Australia’s Constitution and can answer questions on whether a person is eligible to stand for Parliament.  
 
