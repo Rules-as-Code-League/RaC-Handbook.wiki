@@ -1,6 +1,6 @@
 # What is 'Rules as Code'?
 
-The process of translating rules in legislation, regulation, and policy into code so they can be consumed and interpreted by computers.
+The process of translating rules in legislation, regulation, and policy into machine-consumable languages (code) so they can be read and used by computers.
 
 Existing rules that are in text - such as laws - will need to be translated. However, future rules can be simultaneously drafted and published in human readable text and machine-readable code for better results.   
 
