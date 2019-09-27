@@ -1,1 +1,1 @@
-API - Applied Programming Interface - a conduit for systems to talk to each other.
+* **API** - Applied Programming Interface - a conduit for systems to talk to each other.
