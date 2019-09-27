@@ -21,6 +21,8 @@ We can take this approach with other systems and services, and use coded rules t
 Secondly, it would be far more efficient. Currently, we have numerous businesses each coding their own version of the same laws. This creates the risk that translations will be incorrect or misinterpreted. In contrast, a single government-provided and assured translation, made available via Application Programming Interfaces (‘APIs’, which make it possible for machines to speak with one another and transact) would cut down on this needless duplication. Regulators would be able to see the rules being consumed, and the community would have certainty that the rules being used by automated systems were the correct interpretation (or even certified to be correct). A single set of government-assured coded rules would also be a boon to the private sector. They wouldn’t have to devote resources into translating the rules into a form their systems could use - saving money, increasing productivity and profits and, therefore, increasing the tax base. 
  
 What’s more, individuals, small businesses and startups could use the APIs as well, removing expensive barriers to competition and creating a more even playing field.
+
+![Rules engine concept, showing multiple systems linked to a single set of rules,](https://www.digital.nsw.gov.au/sites/default/files/inline-images/Rule%20Engine%20Concept.png)
  
 As a bonus, when the rules or laws change, the code can be amended and the linked systems would be updated automatically. Everyone wins.
  
