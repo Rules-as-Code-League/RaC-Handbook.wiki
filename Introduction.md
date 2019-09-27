@@ -1,3 +1,39 @@
 # What is 'Rules as Code'?
 
 # Why do we need Rules as Code?
+
+Why should we do this?
+ 
+Companies and government departments have to continually translate relevant legislation, laws or rules into software and machine consumable languages – code – and this allows them to use digital systems and platforms to automate some of their compliance obligations. For example, banks routinely develop systems which automate or assist with the recording and reporting of large transactions to help them comply with anti money-laundering and counter-terrorism financing laws.
+ 
+The private sector is currently investing heavily in regtech because it will save them money by reducing compliance costs. Deloitte Access Economics estimates that Australian federal, state and local government rules and regulations cost $27 billion a year to administer, and $67 billion a year to comply with. So it’s no surprise that the private sector is enthusiastic in looking for new solutions in this space. 
+ 
+However, making laws and other rules machine consumable could also be used to deliver a host of benefits for governments and the community.
+ 
+## Rules as Code would enable better, faster, more transparent services
+ 
+Firstly, legislation isn’t a scintillating read – it’s drafted for precision of meaning, not readability or accessibility. This means that anyone outside of the legal industry (and many people within it) can find laws difficult to understand. If we publish machine-consumable version of our laws, we can build systems and services to make them easier to understand and apply. 
+ 
+An excellent example is the ATO’s eTax offering. By coding its taxation rules, the Government has created an easier and more efficient way for us to lodge tax returns, and has even automated certain aspects of the process by enabling ‘prefills’ via integrations with banks and insurers. Also in the world of taxation, the French government has used its coded taxation rules to build a series of ‘simulators’ to help French taxpayers understand how tax laws apply to them. 
+ 
+We can take this approach with other systems and services, and use coded rules to deliver services that are not only faster, but fairer and more transparent. That is, we can use coded rules to build automated or semi-automated systems that deliver a result, an explanation of the rules applied to get to the result, and all inputs and evidence considered. It’s essential that decisions be transparent and explainable, especially for governments, whether those decisions are made by a person or a machine.
+ 
+## Rules as Code would eliminate needless duplication
+ 
+Secondly, it would be far more efficient. Currently, we have numerous businesses each coding their own version of the same laws. This creates the risk that translations will be incorrect or misinterpreted. In contrast, a single government-provided and assured translation, made available via Application Programming Interfaces (‘APIs’, which make it possible for machines to speak with one another and transact) would cut down on this needless duplication. Regulators would be able to see the rules being consumed, and the community would have certainty that the rules being used by automated systems were the correct interpretation (or even certified to be correct). A single set of government-assured coded rules would also be a boon to the private sector. They wouldn’t have to devote resources into translating the rules into a form their systems could use - saving money, increasing productivity and profits and, therefore, increasing the tax base. 
+ 
+What’s more, individuals, small businesses and startups could use the APIs as well, removing expensive barriers to competition and creating a more even playing field. For example, at this year’s GovHack, one team used the eligibility rules from ServiceNSW’s cost of Living Service, coded by the Digital.NSW Rules as Code project, to create an education support tool to guide parents through the available rebates and services from kindergarten to high school. And they did this in a single weekend.  
+ 
+As a bonus, when the rules or laws change, the code can be amended and the linked systems would be updated automatically. Everyone wins.
+ 
+## Rules as Code gives us a new way to model and test laws 
+ 
+Thirdly, if our laws are machine consumable, we can take a whole new approach to testing them, and modelling different legislative approaches. 
+ 
+Specifically, we can use coded rules to rapidly test proposed rulesets against dozens, hundreds or thousands of test scenarios to see if they will operate as intended - what’s known in the software world as ‘regression’ testing. We can also model more efficiently - try out different options, and see which gets us closer to the desired effect. 
+ 
+Of course, this ability is only useful if there’s an opportunity to change the rules. If the ruleset is contained in legislation that has already been enacted, it’s going to be more difficult to amend them. This means that we need to rethink how we draft rules. It won’t be sufficient to draft and pass legislation, and circle back to do the translation - we have to draft the code and the human-readable text at the same time, and allow them to influence each other.  
+ 
+Effective test-driven regulation and legislation means firstly assembling a multidisciplinary group of policy, drafting and rules consumers (service designers and developers) to understand and agree the purpose, concept and logic behind a piece of legislation with an accompanying coded ruleset. By collocating with drafters and coders, this group can then simultaneously co-draft human and machine readable versions of the rules for testing - with humans and machines. This allows for more holistic modelling of impacts, and provides and the opportunity to test the coded rules with end users (regulated entities, service providers, etc.) before publication. 
+ 
+Ideally, if dealing with a legislation ruleset, the draft legislation would be published for consultation together with an API enabling access to the draft coded rules, and stakeholders could test the rules and use the code to inform their submissions. Once enacted by the government, the machine readable form (the API) could be publicly available immediately. Regulated entities could link their systems to the ruleset instantly, reducing the time and cost to implement and reducing the risk of mistranslation or variability in interpretations. 
