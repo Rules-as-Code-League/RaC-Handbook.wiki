@@ -36,7 +36,7 @@ Effective test-driven regulation and legislation means firstly assembling a mult
  
 Ideally, if dealing with a legislation ruleset, the draft legislation would be published for consultation together with an API enabling access to the draft coded rules, and stakeholders could test the rules and use the code to inform their submissions. Once enacted by the government, the machine readable form (the API) could be publicly available immediately. Regulated entities could link their systems to the ruleset instantly, reducing the time and cost to implement and reducing the risk of mistranslation or variability in interpretations.
 
-# Human readable rules won't (and shouldn't) go away 
+## Human readable rules won't (and shouldn't) go away 
 
 Humans still need to be able to read and interpret rules. Further, machines can’t do nuance or interpretation. They only deal with absolutes. The rules we can currently code effectively are prescriptive – black or white, yes or no. Many of our laws are not prescriptive, but require subjective perspectives and nuance, consideration of the various circumstances of the case. That is, we need humans - administrators, regulators, lawyers, judges - to interpret and apply them. 
  
