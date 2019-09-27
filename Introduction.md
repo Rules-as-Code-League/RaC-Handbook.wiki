@@ -1,5 +1,9 @@
 # What is 'Rules as Code'?
 
+The process of translating rules in legislation, regulation, and policy into code so they can be consumed and interpreted by computers.
+
+Existing rules that are in text - such as laws - will need to be translated. However, future rules can be simultaneously drafted and published in human readable text and machine-readable code for better results.   
+
 # Why do we need Rules as Code?
  
 Our society runs on software, and our laws are written in text. This means that companies and governments have to continually translate relevant legislation, laws or rules into software and machine consumable languages to use software solutions. For example, governments want to be able to automate aspects of their decision making, so they can work more efficiently. Companies want to use digital systems and platforms to automate some of their compliance obligations - for instance, banks routinely develop systems which automate or assist with the recording and reporting of large transactions to help them comply with anti money-laundering and counter-terrorism financing laws.
@@ -10,7 +14,7 @@ However, making laws and other rules machine consumable could also be used to de
  
 ## Rules as Code would enable better, faster, more transparent services
  
-Firstly, legislation isn’t a scintillating read – it’s drafted for precision of meaning, not readability or accessibility. This means that anyone outside of the legal industry (and many people within it) can find laws difficult to understand. If we publish machine-consumable version of our laws, we can build systems and services to make them easier to understand and apply. 
+Legislation isn’t a scintillating read – it’s drafted for precision of meaning, not readability or accessibility. This means that anyone outside of the legal industry (and many people within it) can find laws difficult to understand. If we publish machine-consumable version of our laws and other rules such as those in public policy documents, we can build systems and services to make them easier to understand and apply. 
  
 An excellent example is tax lodgement systems, such as the Australian Taxation Office's web-based eTax system. By coding its taxation rules, the Australian Government has created an easier and more efficient way for people to lodge tax returns, and has even automated certain aspects of the process by enabling ‘prefills’ via integrations with banks and insurers. Also in the world of taxation, the French government has used its coded taxation rules to build a series of ‘simulators’ to help French taxpayers understand how tax laws apply to them. 
  
@@ -45,4 +49,3 @@ Humans still need to be able to read and interpret rules. Further, machines can�
 Even in those scenarios, coded rules can help – by automating the black and white aspects of the question, we can escalate the parts that require nuance for human consideration. 
 
 This will allow us to dedicate our human resources to the difficult and complex work, leaving the process-driven drudgery to our robot friends.
-
