@@ -6,6 +6,10 @@ Existing rules that are in text - such as laws - will need to be translated.
 
 However, future rules can be simultaneously drafted and published in human readable text and machine-readable code for better results.
 
+## Who is this for?
+
+This handbook focuses on the needs and roles of governments and the public sector in adopting Rules as Code.
+
 # Why code rules? - A two minute summary
 
 Our society runs on rules set out in legislation, regulation and policy. 
