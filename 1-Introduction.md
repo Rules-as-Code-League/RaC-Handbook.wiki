@@ -2,9 +2,25 @@
 
 The process of translating rules in legislation, regulation, and policy into machine-consumable languages (code) so they can be read and used by computers.
 
-Existing rules that are in text - such as laws - will need to be translated. However, future rules can be simultaneously drafted and published in human readable text and machine-readable code for better results.   
+Existing rules that are in text - such as laws - will need to be translated. 
 
-# Why do we need Rules as Code?
+However, future rules can be simultaneously drafted and published in human readable text and machine-readable code for better results.
+
+# Why code rules? - A two minute summary
+
+Our society runs on rules set out in legislation, regulation and policy. 
+
+However, these rules are often complicated, and difficult for people to understand. 
+
+When we enable software and systems to understand those rules – by coding them – we open up opportunities to make government easier for people and businesses. 
+
+* Coded rules could help users understand the rules (for example, by enabling eligibility checkers and calculators to help people understand what the rules mean for them) 
+* Coded rules could enable automated or semi-automated administrative decision-making processes (for example, application forms and processing of applications) 
+* Coding rules could make legal compliance easier (for example, by enabling regulated organisations to build business systems that draw on coded rules to automate compliance) 
+* Policy makers could use coded rules to quickly and effectively model the outcome of proposed legislative or policy reforms using data and automated scenario testing.  
+ 
+
+# Why code rules? - The longer version
  
 Our society runs on software, and our laws are written in text. This means that companies and governments have to continually translate relevant legislation, laws or rules into software and machine consumable languages to use software solutions. For example, governments want to be able to automate aspects of their decision making, so they can work more efficiently. Companies want to use digital systems and platforms to automate some of their compliance obligations - for instance, banks routinely develop systems which automate or assist with the recording and reporting of large transactions to help them comply with anti money-laundering and counter-terrorism financing laws.
  
@@ -49,3 +65,9 @@ Humans still need to be able to read and interpret rules. Further, machines can�
 Even in those scenarios, coded rules can help – by automating the black and white aspects of the question, we can escalate the parts that require nuance for human consideration. 
 
 This will allow us to dedicate our human resources to the difficult and complex work, leaving the process-driven drudgery to our robot friends.
+
+# So what is this thing?
+
+This handbook is a collaborative effort by Rules as Code teams around the world to centralise our knowledge, and make it easier for others to test and adopt rules as code solutions. 
+
+This is an emerging discipline, and it's evolving rapidly. A paper textbook would be out of date before it was printed. That's why we've gone with a wiki - a living document that can be updated as we learn how to do Rules as Code better and more efficiently.  
