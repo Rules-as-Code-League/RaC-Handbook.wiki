@@ -57,9 +57,3 @@ Humans still need to be able to read and interpret rules. Further, machines canâ
 Even in those scenarios, coded rules can help â€“ by automating the black and white aspects of the question, we can escalate the parts that require nuance for human consideration. 
 
 This will allow us to dedicate our human resources to the difficult and complex work, leaving the process-driven drudgery to our robot friends.
-
-# So what is this thing?
-
-This handbook is a collaborative effort by Rules as Code teams around the world to centralise our knowledge, and make it easier for others to test and adopt rules as code solutions. 
-
-This is an emerging discipline, and it's evolving rapidly. A paper textbook would be out of date before it was printed. That's why we've gone with a wiki - a living document that can be updated as we learn how to do Rules as Code better and more efficiently.  
