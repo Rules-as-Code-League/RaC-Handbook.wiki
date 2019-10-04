@@ -12,6 +12,8 @@ However, future rules can be simultaneously drafted and published in human reada
 
 This handbook focuses on the needs and roles of governments and the public sector in adopting Rules as Code.
 
+However, if you're in the private sector and looking to code rules for use by business systems, you may still find some useful advice here.
+
 # So what is this thing?
 This handbook is a collaborative effort by Rules as Code teams around the world to centralise our knowledge, and make it easier for others to test and adopt rules as code solutions.
 
