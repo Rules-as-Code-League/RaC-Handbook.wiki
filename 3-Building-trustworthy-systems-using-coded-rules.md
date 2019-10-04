@@ -1,4 +1,4 @@
-When you build a system based on coded rules (especially a system that makes decisions), you should be aiming to build a system that models the ideal aspects of a fair human-mediated decision-making process.
+When you build a system based on coded rules (especially a system that makes decisions), you should be aiming to build a system that models the ideal aspects of a fair human-mediated process.
 
 Specifically, your system should be: 
 * Transparent
