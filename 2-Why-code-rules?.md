@@ -7,7 +7,7 @@ However, these rules are often complicated, and difficult for people to understa
 When we enable software and systems to understand those rules – by coding them – we open up opportunities to make government easier for people and businesses. 
 
 * **Help people understand the rules:** Coded rules could help users understand the rules (for example, by enabling eligibility checkers and calculators to help people understand what the rules mean for them) 
-* **Enable automation:** Coded rules could enable automated or semi-automated administrative decision-making processes (for example, application forms and processing of applications) 
+* **Enable automation and AI-enabled solutions:** Coded rules could enable automated or semi-automated administrative decision-making processes (for example, application forms and processing of applications). Artificial-intelligence (AI) enabled systems may be able to do many talks, but only if they understand the parameters of those task - so coded rules will be essential for AI solutions.  
 * **Make compliance easier:** Coding rules could make legal compliance easier (for example, by enabling regulated organisations to build business systems that draw on coded rules to automate compliance) 
 * **Test and model:** Policy makers could use coded rules to quickly and effectively model the outcome of proposed legislative or policy reforms using data and automated scenario testing.  
  
