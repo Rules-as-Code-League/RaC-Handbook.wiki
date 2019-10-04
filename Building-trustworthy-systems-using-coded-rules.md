@@ -46,3 +46,10 @@ In the EU, decisions must not be fully automated (i.e., without a human involved
 
 ## Appealable
 
+Systems are made by people, and anything made by people will have flaws. It is inevitable that your system will make an incorrect decision at some point, whether due to a coding error, poor data, or user input error.
+
+That's why it's critical that there be a clear appeals process - a way to get a human in the decision-making loop, that the user can communicate with and to whom they can explain why the decision is wrong.
+
+If you have build your system to deliver transparent, traceable decisions, then the appeal should be easy to resolve.
+
+Without an effective, accessible appeals system, some users will have incorrect outcomes and negative experience; this poses a risk to overall trust in your system. No one wants to be at the mercy of an uncaring machine, let alone one that is wrong.    
