@@ -8,11 +8,13 @@ Specifically, your system should be:
 
 ## Transparent
 
+### If your rules are coded, your code should be visible
 When we write laws, those laws are published and publicly accessible. The same should be true of the rules that your systems runs on. The code should be inspectable and testable, so the community can determine for themselves whether the rule or the code are correct.
 
 This is one reason why open systems like OpenFisca are popular for Rules as Code projects.
 
-If your system doesn't involve human input, you should also be open about that. In some jurisdictions, this is a legislative requirement. For example, under the EU General Data Protection Regulation, EU data subjects have a right not to be subject to wholly automated decision-making, except where authorised by law or where the data subject explicitly consents (Art. 22). Ideally, you should declare that your system or your decision is automated, and provide a way for the user in involve a human (such as a human-mediated appeals process; see below under 'Accountable').  
+### If you automate decision-making, that should be clear
+If your system doesn't involve human input, you should also be open about that. In some jurisdictions, this is a legislative requirement. For example, under the EU General Data Protection Regulation, EU data subjects have a right not to be subject to wholly automated decision-making, except where authorised by law or where the data subject explicitly consents (Art. 22). Ideally, you should declare that your system or your decision is automated, and provide a way for the user in involve a human (such as a human-mediated appeals process; see below under 'Appealable').  
 
 Failure to be transparent will compromise public trust in the system.
 
@@ -22,14 +24,14 @@ Failure to be transparent will compromise public trust in the system.
 
 It is a foundational principle of administrative decision-making that, when a decision is made, the decision maker must give reasons for the decision. A decision is a decision, whether it is made by a person, or delegated to a machine. So when we create decision-making systems, we should adhere to that same principle of traceablity. 
 
-Using systems that consume coded rules give us the opportunity to easily and accurately detail how and why decisions have been made. Systems can designed to deliver:
+Using systems that consume coded rules gives us the opportunity to easily and accurately detail how and why decisions have been made. We can design systems to deliver:
 * the decision,
 * the rules applying to that decision, and
 * the evidence to which the rules were applied.
 
-This better enables to recipient of the decision to assure themselves that the right rules and evidence were applied, and therefore that the decision is correct. 
+This better enables the recipient or subject of the decision to assure themselves that the right rules and evidence were applied and, therefore, that the decision is correct. 
 
-Further, if the recipient considers that the wrong rules were applied, or that the evidence was incorrect or incomplete, then a tracable decision better enables them to appeal the decision, and ideally makes it easier to determine the validity of the appeal.
+Further, if the recipient considers that the wrong rules were applied, or that the evidence was incorrect or incomplete, then a traceable decision better enables them to appeal the decision and, ideally, makes it easier to determine the validity of the appeal.
 
 ### Examples
 **Australia:** The Australasian Legal Information Institute (Austlii) has built a rule-base legal inferencing platform called [DataLex](http://austlii.community/foswiki/DataLex/WebHome). They have built a proof-of-concept [chatbot](http://austlii.community/foswiki/DataLex/ElectKB) that interprets s44 of Australia’s Constitution and can answer questions on whether a person is eligible to stand for Parliament. The chatbot delivers a report that sets out its conclusion, together with the relevant rules and the evidence applied. 
@@ -46,7 +48,7 @@ In the EU, decisions must not be fully automated (i.e., without a human involved
 
 ## Appealable
 
-Systems are made by people, and anything made by people will have flaws. It is inevitable that your system will make an incorrect decision at some point, whether due to a coding error, poor data, or user input error.
+Systems are made by people, and anything made by people will have flaws. It is inevitable that your system will make an incorrect decision or create an incorrect result at some point, whether due to a coding error, poor data, or user input error.
 
 That's why it's critical that there be a clear appeals process - a way to get a human in the decision-making loop, that the user can communicate with and to whom they can explain why the decision is wrong.
 
