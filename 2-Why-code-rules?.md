@@ -29,15 +29,23 @@ An excellent example is tax lodgement systems, such as the Australian Taxation O
 We can take this approach with other systems and services, and use coded rules to deliver services that are not only faster, but fairer and more transparent. That is, we can use coded rules to build automated or semi-automated systems that deliver a result, an explanation of the rules applied to get to the result, and all inputs and evidence considered. It’s essential that decisions be transparent and explainable, especially for governments, whether those decisions are made by a person or a machine.
  
 ## Rules as Code would eliminate needless duplication
- 
+
 Secondly, it would be far more efficient. Currently, we have numerous businesses each coding their own version of the same laws. This creates the risk that translations will be incorrect or misinterpreted. In contrast, a single government-provided and assured translation, made available via Application Programming Interfaces (‘APIs’, which make it possible for machines to speak with one another and transact) would cut down on this needless duplication. Regulators would be able to see the rules being consumed, and the community would have certainty that the rules being used by automated systems were the correct interpretation (or even certified to be correct). A single set of government-assured coded rules would also be a boon to the private sector. They wouldn’t have to devote resources into translating the rules into a form their systems could use - saving money, increasing productivity and profits and, therefore, increasing the tax base. 
  
 What’s more, individuals, small businesses and startups could use the APIs as well, removing expensive barriers to competition and creating a more even playing field.
-
-![Rules engine concept, showing multiple systems linked to a single set of rules,](https://www.digital.nsw.gov.au/sites/default/files/inline-images/Rule%20Engine%20Concept.png)
  
 As a bonus, when the rules or laws change, the code can be amended and the linked systems would be updated automatically. Everyone wins.
- 
+
+## Coding existing rules
+
+We have a lot of rules that are already written - in text - that are already in force and applied. These need to be translated into code. 
+
+![Rules engine concept, showing multiple systems linked to a single set of rules,](https://www.digital.nsw.gov.au/sites/default/files/inline-images/Rule%20Engine%20Concept.png)
+
+### Coding new rules
+
+We can also ‘co-draft’ rules. That is, we can use multi-functional teams to write the text version and the code simultaneously. This brings several benefits. It allows translation issues to be identified early, so that we don’t issue rules that can’t be coded, or are problematic to code. Also, coded rules require a logical structure and clear definitions - the rigour required in coding an effective rule set can influence and enhance the logic and structure of the text version. In this way, co-drafting can help us make rules that are more consumable by humans and machines. 
+
 ## Rules as Code gives us a new way to model and test laws 
  
 Thirdly, if our laws are machine consumable, we can take a whole new approach to testing them, and modelling different legislative approaches. 
