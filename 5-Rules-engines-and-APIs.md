@@ -27,3 +27,4 @@ See discussion of the [Symbol Management Problem by Dorian Taylor](https://t.co/
 
 A number of research projects are underway in the field of computational law and rules-as-code:
 - Legalese.com's L4 language, under construction, has the ambition of doing for law what SQL did for databases.
+- Accord Project has put forward a simplified schema language called [Concerto](https://www.accordproject.org/projects/concerto), for smart contracts.
