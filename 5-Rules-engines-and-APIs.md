@@ -8,6 +8,7 @@ The following have been identified as potentially useful for Rules As Code:
 - [LPS](http://lps.doc.ic.ac.uk/)
 - Stanford's [Worksheets (open)](http://worksheets.stanford.edu/homepage/index.php) and [Symbium (commercialisation)](https://symbium.com/services)
 - [Neota Logic](https://www.neotalogic.com/)
+- [DocAssemble](https://docassemble.org/) and [Blawx](https://www.blawx.com/)
 
 Closely associated with rules engines are ontology management systems:
 - [Protégé](https://protege.stanford.edu/)
