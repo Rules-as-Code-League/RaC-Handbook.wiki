@@ -10,6 +10,14 @@ The following have been identified as potentially useful for Rules As Code:
 - [Neota Logic](https://www.neotalogic.com/)
 - [DocAssemble](https://docassemble.org/) and [Blawx](https://www.blawx.com/)
 
+All of these technologies remain to be evaluated under a variety of RaC requirements, such as
+- suitability for embedding into a web application
+  - as a front-end Javascript app
+  - as a back-end traditional web app
+  - as a set of APIs
+- expressiveness and tractability
+- tooling support
+
 Closely associated with rules engines are ontology management systems:
 - [Protégé](https://protege.stanford.edu/)
 
