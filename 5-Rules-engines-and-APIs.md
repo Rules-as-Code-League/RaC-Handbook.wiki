@@ -1,5 +1,3 @@
-A list of rule engines can be found in the Wikipedia article [Semantic Reasoner](https://en.wikipedia.org/wiki/Semantic_reasoner).
-
 The following have been identified as potentially useful for Rules As Code:
 - [json-rules-engine](https://github.com/cachecontrol/json-rules-engine/)
 - [OpenFisca](https://openfisca.org/en/)
@@ -10,6 +8,8 @@ The following have been identified as potentially useful for Rules As Code:
 - [Neota Logic](https://www.neotalogic.com/)
 - [DocAssemble](https://docassemble.org/) and [Blawx](https://www.blawx.com/)
 
+A longer list of rule engines can be found in the Wikipedia article [Semantic Reasoner](https://en.wikipedia.org/wiki/Semantic_reasoner).
+
 All of these technologies remain to be evaluated under a variety of RaC requirements, such as
 - suitability for embedding into a web application
   - as a front-end Javascript app
@@ -17,6 +17,8 @@ All of these technologies remain to be evaluated under a variety of RaC requirem
   - as a set of APIs
 - expressiveness and tractability
 - tooling support
+
+Jason Morris's LLM thesis (Nov 2019) contains just such a survey.
 
 Closely associated with rules engines are ontology management systems:
 - [Protégé](https://protege.stanford.edu/)
@@ -31,8 +33,11 @@ Other standards for rules include:
 - [Akoma Ntoso](http://www.akomantoso.org/) (syntax)
 - [RIF](https://www.w3.org/TR/rif-overview/) (Semantic Web)
 
-See discussion of the [Symbol Management Problem by Dorian Taylor](https://t.co/inK0A7u980?amp=1); it offers a perspective on the history of Semantic Web and how it is relevant today.
+See discussion of the [Symbol Management Problem by Dorian Taylor](https://t.co/inK0A7u980?amp=1); it offers a perspective on the history of Semantic Web and how it is relevant today. Integration with Semantic Web is attractive because it suggests the possibility of reusing an existing ontology, so that we don't have to reinvent the wheel. Possible existing ontologies include
+- http://stl.mie.utoronto.ca/colore/
+- http://kbpedia.org/
+However, we may discover that for the purposes of RaC, a sovereign jurisdiction needs to roll its own ontology, because that degree of precision is essential to the notion of sovereignty. In that case, something like [LKIF](https://github.com/RinkeHoekstra/lkif-core) might make more sense.
 
 A number of research projects are underway in the field of computational law and rules-as-code:
-- Legalese.com's L4 language, under construction, has the ambition of doing for law what SQL did for databases.
+- Legalese.com's L4 language, under construction, aims to support expression and reasoning but also natural language generation, hence isomorphism.
 - Accord Project has put forward a simplified schema language called [Concerto](https://www.accordproject.org/projects/concerto), for smart contracts.
