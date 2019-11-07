@@ -32,6 +32,7 @@ Other standards for rules include:
 - [LegalRuleML](https://www.oasis-open.org/committees/legalruleml/) (and RuleML generally attempt to represent semantics)
 - [Akoma Ntoso](http://www.akomantoso.org/) (syntax)
 - [RIF](https://www.w3.org/TR/rif-overview/) (Semantic Web)
+- Common Logic
 
 See discussion of the [Symbol Management Problem by Dorian Taylor](https://t.co/inK0A7u980?amp=1); it offers a perspective on the history of Semantic Web and how it is relevant today. Integration with Semantic Web is attractive because it suggests the possibility of reusing an existing ontology, so that we don't have to reinvent the wheel. Possible existing ontologies include
 - http://stl.mie.utoronto.ca/colore/
