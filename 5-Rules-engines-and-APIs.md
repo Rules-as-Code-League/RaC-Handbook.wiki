@@ -7,6 +7,7 @@ The following have been identified as potentially useful for Rules As Code:
 - Stanford's [Worksheets (open)](http://worksheets.stanford.edu/homepage/index.php) and [Symbium (commercialisation)](https://symbium.com/services)
 - [Neota Logic](https://www.neotalogic.com/)
 - [DocAssemble](https://docassemble.org/) and [Blawx](https://www.blawx.com/)
+- Drools
 
 A longer list of rule engines can be found in the Wikipedia article [Semantic Reasoner](https://en.wikipedia.org/wiki/Semantic_reasoner).
 
@@ -15,8 +16,8 @@ All of these technologies remain to be evaluated under a variety of RaC requirem
   - as a front-end Javascript app
   - as a back-end traditional web app
   - as a set of APIs
-- expressiveness and tractability
-- tooling support
+- expressiveness (forward-chaining? Backward-chaining?) and tractability
+- tooling support (IDEs? Import/Export?)
 
 Jason Morris's LLM thesis (Nov 2019) contains just such a survey.
 
