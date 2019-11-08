@@ -8,6 +8,7 @@ The following have been identified as potentially useful for Rules As Code:
 - [Neota Logic](https://www.neotalogic.com/)
 - [DocAssemble](https://docassemble.org/) and [Blawx](https://www.blawx.com/)
 - Drools
+- Oracle Policy Automation
 
 A longer list of rule engines can be found in the Wikipedia article [Semantic Reasoner](https://en.wikipedia.org/wiki/Semantic_reasoner).
 
