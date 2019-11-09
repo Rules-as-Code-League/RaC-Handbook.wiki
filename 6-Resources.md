@@ -22,7 +22,9 @@ NSW Rules as Code Showcase (11 April 2019):
 
 # Helpful links
 
-* [NZ LabPlus: Better Rules for Government Discovery Report Summary ](https://www.digital.govt.nz/blog/labplus-better-rules-for-government-discovery-report/) and [full report](https://www.digital.govt.nz/dmsdocument/95-better-rules-for-government-discovery-report/html) (April 2018)
-* [Digital.NSW Rules as Code Emerging Technology Guide](https://www.digital.nsw.gov.au/digital-transformation/policy-lab/rules-code)
-* [Data61 Regulation as a Platform concept diagram](http://e-maujean.net/projects/digital-legislation/assets/raap-concept.pdf)
+[NZ LabPlus: Better Rules for Government Discovery Report Summary ](https://www.digital.govt.nz/blog/labplus-better-rules-for-government-discovery-report/) and [full report](https://www.digital.govt.nz/dmsdocument/95-better-rules-for-government-discovery-report/html) (April 2018)
+
+[Digital.NSW Rules as Code Emerging Technology Guide](https://www.digital.nsw.gov.au/digital-transformation/policy-lab/rules-code)
+
+[Data61 Regulation as a Platform concept diagram](http://e-maujean.net/projects/digital-legislation/assets/raap-concept.pdf)
 
