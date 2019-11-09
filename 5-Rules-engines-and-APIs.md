@@ -1,4 +1,4 @@
-The following have been identified as potentially useful for Rules As Code:
+The following rules engines have been identified as potentially useful for Rules As Code:
 - [json-rules-engine](https://github.com/cachecontrol/json-rules-engine/)
 - [OpenFisca](https://openfisca.org/en/)
 - [Data61's RaaP](https://digital-legislation.net/)
