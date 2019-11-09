@@ -19,6 +19,12 @@ Our society runs on software, and our laws are written in text. This means that 
 The private sector is currently investing heavily in regtech because it will save them money by reducing compliance costs. Deloitte Access Economics estimates that - just in Australia - federal, state and local government rules and regulations cost $27 billion a year to administer, and $67 billion a year to comply with. So it’s no surprise that the private sector is enthusiastic in looking for new solutions in this space. 
  
 However, making laws and other rules machine consumable could also be used to deliver a host of benefits for governments and the community.
+
+## The status quo
+
+
+
+![](https://i.imgur.com/AOCrZFn.png)
  
 ## Rules as Code would enable better, faster, more transparent services
  
@@ -36,10 +42,6 @@ What’s more, individuals, small businesses and startups could use the APIs as 
  
 As a bonus, when the rules or laws change, the code can be amended and the linked systems would be updated automatically. Everyone wins.
 
-### Status quo
-
-![](https://i.imgur.com/AOCrZFn.png)
-
 ### Coding existing rules
 
 We have a lot of rules that are already written - in text - that are already in force and applied. These need to be translated into code. 
@@ -50,7 +52,7 @@ We have a lot of rules that are already written - in text - that are already in 
 
 We can also ‘co-draft’ rules. That is, we can use multi-functional teams to write the text version and the code simultaneously. This brings several benefits. It allows translation issues to be identified early, so that we don’t issue rules that can’t be coded, or are problematic to code. Also, coded rules require a logical structure and clear definitions - the rigour required in coding an effective rule set can influence and enhance the logic and structure of the text version. In this way, co-drafting can help us make rules that are more consumable by humans and machines. 
 
-![](https://i.imgur.com/AOCrZFn.png)
+![](https://imgur.com/HkgiCBg)
 
 ## Rules as Code gives us a new way to model and test laws 
  
