@@ -54,7 +54,7 @@ We can create huge efficiencies by identifying rulesets that would have signific
 
 We can also ‘co-draft’ new rules. That is, we can use multi-functional teams to write the text version and the code simultaneously. This brings several benefits. It allows translation issues to be identified early, so that we don’t issue rules that can’t be coded, or are problematic to code. Also, coded rules require a logical structure and clear definitions - the rigour required in coding an effective rule set can influence and enhance the logic and structure of the text version. In this way, co-drafting can help us make rules that are more consumable by humans and machines. For example:
 
-![](https://imgur.com/HkgiCBg)
+![](https://imgur.com/a/wAJntHV)
 
 ## Rules as Code gives us a new way to model and test laws 
  
