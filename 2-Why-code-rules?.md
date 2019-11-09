@@ -36,6 +36,10 @@ What’s more, individuals, small businesses and startups could use the APIs as 
  
 As a bonus, when the rules or laws change, the code can be amended and the linked systems would be updated automatically. Everyone wins.
 
+### Status quo
+
+![](https://i.imgur.com/AOCrZFn.png)
+
 ### Coding existing rules
 
 We have a lot of rules that are already written - in text - that are already in force and applied. These need to be translated into code. 
@@ -45,6 +49,8 @@ We have a lot of rules that are already written - in text - that are already in 
 ### Coding new rules
 
 We can also ‘co-draft’ rules. That is, we can use multi-functional teams to write the text version and the code simultaneously. This brings several benefits. It allows translation issues to be identified early, so that we don’t issue rules that can’t be coded, or are problematic to code. Also, coded rules require a logical structure and clear definitions - the rigour required in coding an effective rule set can influence and enhance the logic and structure of the text version. In this way, co-drafting can help us make rules that are more consumable by humans and machines. 
+
+![](https://i.imgur.com/AOCrZFn.png)
 
 ## Rules as Code gives us a new way to model and test laws 
  
