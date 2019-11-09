@@ -44,13 +44,15 @@ As a bonus, when the rules or laws change, the code can be amended and the linke
 
 ### Coding existing rules
 
-We have a lot of rules that are already written - in text - that are already in force and applied. These need to be translated into code. 
+We have a lot of rules that are already written - in text - that are already in force and applied. 
+
+We can create huge efficiencies by identifying rulesets that would have significant impacts if coded, and doing the work to code them and make them usable:  
 
 ![Rules engine concept, showing multiple systems linked to a single set of rules,](https://www.digital.nsw.gov.au/sites/default/files/inline-images/Rule%20Engine%20Concept.png)
 
 ### Coding new rules
 
-We can also ‘co-draft’ rules. That is, we can use multi-functional teams to write the text version and the code simultaneously. This brings several benefits. It allows translation issues to be identified early, so that we don’t issue rules that can’t be coded, or are problematic to code. Also, coded rules require a logical structure and clear definitions - the rigour required in coding an effective rule set can influence and enhance the logic and structure of the text version. In this way, co-drafting can help us make rules that are more consumable by humans and machines. 
+We can also ‘co-draft’ new rules. That is, we can use multi-functional teams to write the text version and the code simultaneously. This brings several benefits. It allows translation issues to be identified early, so that we don’t issue rules that can’t be coded, or are problematic to code. Also, coded rules require a logical structure and clear definitions - the rigour required in coding an effective rule set can influence and enhance the logic and structure of the text version. In this way, co-drafting can help us make rules that are more consumable by humans and machines. For example:
 
 ![](https://imgur.com/HkgiCBg)
 
