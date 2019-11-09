@@ -22,6 +22,6 @@ NSW Rules as Code Showcase (11 April 2019):
 
 # Helpful links
 
-NZ LabPlus: Better Rules for Government Discovery Report Summary and full report (April 2018) 
+[NZ LabPlus: Better Rules for Government Discovery Report Summary ](https://www.digital.govt.nz/blog/labplus-better-rules-for-government-discovery-report/) and [full report](https://www.digital.govt.nz/dmsdocument/95-better-rules-for-government-discovery-report/html) (April 2018) 
 Data61 Regulation as a Platform concept diagram 
 
