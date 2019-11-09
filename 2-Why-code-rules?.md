@@ -36,7 +36,7 @@ What’s more, individuals, small businesses and startups could use the APIs as 
  
 As a bonus, when the rules or laws change, the code can be amended and the linked systems would be updated automatically. Everyone wins.
 
-## Coding existing rules
+### Coding existing rules
 
 We have a lot of rules that are already written - in text - that are already in force and applied. These need to be translated into code. 
 
