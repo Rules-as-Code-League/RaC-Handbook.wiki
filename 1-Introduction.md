@@ -2,7 +2,7 @@ Welcome to the RaC-Handbook wiki!
 
 # What is 'Rules as Code'?
 
-The process of translating rules in legislation, regulation, and policy into machine-consumable languages (code) so they can be read and used by computers.
+The process of drafting rules in legislation, regulation, and policy in machine-consumable languages (code) so they can be read and used by computers.
 
 Existing rules that are in text - such as laws - will need to be translated. 
 
