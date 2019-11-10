@@ -1,3 +1,8 @@
+# What is a Rules Engine?
+
+A ‘rules engine’ or ‘logic engine’ is a piece of software that holds coded rules and makes them available for use. For example, a service could connect to a rule engine via an API to consume the relevant rules to deliver the service. 
+
+# Rules Engine options
 The following rules engines have been identified as potentially useful for Rules As Code:
 - [json-rules-engine](https://github.com/cachecontrol/json-rules-engine/)
 - [OpenFisca](https://openfisca.org/en/)
