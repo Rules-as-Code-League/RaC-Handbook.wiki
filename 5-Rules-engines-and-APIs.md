@@ -12,7 +12,7 @@ The following rules engines have been identified as potentially useful for Rules
 - Stanford's [Worksheets (open)](http://worksheets.stanford.edu/homepage/index.php) and [Symbium (commercialisation)](https://symbium.com/services)
 - [Neota Logic](https://www.neotalogic.com/)
 - [DocAssemble](https://docassemble.org/) and [Blawx](https://www.blawx.com/)
-- Drools
+- Drools (productized as [Red Hat Decision Manager](https://developers.redhat.com/products/red-hat-decision-manager/overview))
 - Oracle Policy Automation
 
 A longer list of rule engines can be found in the Wikipedia article [Semantic Reasoner](https://en.wikipedia.org/wiki/Semantic_reasoner).
