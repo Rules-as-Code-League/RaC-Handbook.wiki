@@ -15,3 +15,4 @@ With coded rules, it is possible to generate a suite of tests - every possible s
 ## How to automate testing
 
 # Modelling using coded rules
+
