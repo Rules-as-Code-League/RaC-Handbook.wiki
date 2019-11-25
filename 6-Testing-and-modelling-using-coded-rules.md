@@ -12,6 +12,8 @@ With coded rules, it is possible to generate a suite of tests - every possible s
 
 ## How to generate test suites
 
+If your ruleset is not too complex, the policy owner or SME can write the tests - setting out each possible scenario, the inputs, and the correct outcomes given those inputs. This can be done in a spreadsheet, having regard to the possible inputs. [How can we illustrate this?]
+
 ## How to automate testing
 
 # Modelling using coded rules
