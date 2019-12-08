@@ -8,7 +8,7 @@ Your system should be:
 * **Accountable** - you should stand by the decision made by the system as a valid decision of your organisation.
 * **Appealable** - the subject of the decision should be able to seek a review of the decision (for example, regarding an error of fact, or if they believe a rule has been incorrectly applied).
 
-A system that does meet these criteria is unlikely to be considered trustworthy; if that is the case, consider redesigning.
+A system that doesn’t meet these criteria is unlikely to be considered trustworthy; if that is the case, consider redesigning.
 
 ## Transparent
 
