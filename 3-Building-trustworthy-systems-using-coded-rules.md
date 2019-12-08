@@ -1,10 +1,14 @@
 When you build a system based on coded rules (especially a system that makes decisions), you should be aiming to build a system that models the ideal aspects of a fair human-mediated process.
 
-Specifically, your system should be: 
-* Transparent
-* Traceable
-* Accountable
-* Appealable.
+## Key principles
+
+Your system should be: 
+* Transparent - your rules should be visible.
+* Traceable - the steps in the decision-making process should be able to be set out.
+* Accountable - you should stand by the decision made by the system as a valid decision of your organisation.
+* Appealable - the subject of the decision should be able to seek a review of the decision (for example, regarding an error of fact, or if they believe a rule has been incorrectly applied.
+
+If your system cannot be audited or appealed, then it should not be automated.
 
 ## Transparent
 
