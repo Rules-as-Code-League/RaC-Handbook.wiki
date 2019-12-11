@@ -59,3 +59,18 @@ That's why it's critical that there be a clear appeals process - a way to get a 
 If you have build your system to deliver transparent, traceable decisions, then the appeal should be easy to resolve.
 
 Without an effective, accessible appeals system, some users will have incorrect outcomes and negative experience; this poses a risk to overall trust in your system. No one wants to be at the mercy of an uncaring machine, let alone one that is wrong.    
+
+# Other Issues
+
+Closely related to these concerns is the challenge of fairness.
+
+## Fairness
+
+See also:
+
+MIT Technology Review, _Can you make AI fairer than a judge? Play our courtroom algorithm game_
+https://www.technologyreview.com/s/613508/ai-fairer-than-judge-criminal-risk-assessment-algorithm/
+
+Inherent Trade-Offs in the Fair Determination of Risk Scores
+Jon Kleinberg, Sendhil Mullainathan, Manish Raghavan
+https://arxiv.org/pdf/1609.05807.pdf
