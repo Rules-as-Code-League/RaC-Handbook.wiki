@@ -70,4 +70,4 @@ See also:
 
 MIT Technology Review, _Can you make AI fairer than a judge? Play our courtroom algorithm game_ [link](https://www.technologyreview.com/s/613508/ai-fairer-than-judge-criminal-risk-assessment-algorithm/)
 
-Inherent Trade-Offs in the Fair Determination of Risk Scores, _Jon Kleinberg, Sendhil Mullainathan, Manish Raghavan_ [link](https://arxiv.org/pdf/1609.05807.pdf)
+_Inherent Trade-Offs in the Fair Determination of Risk Scores_, Jon Kleinberg, Sendhil Mullainathan, Manish Raghavan [link](https://arxiv.org/pdf/1609.05807.pdf)
