@@ -18,7 +18,7 @@ When we write laws, those laws are published and publicly accessible. The same s
 This is one reason why open systems like OpenFisca are popular for Rules as Code projects.
 
 ### If you automate decision-making, that should be clear
-If your system doesn't involve human input, you should also be open about that. In some jurisdictions, this is a legislative requirement. For example, under the EU General Data Protection Regulation, EU data subjects have a right not to be subject to wholly automated decision-making, except where authorised by law or where the data subject explicitly consents (Art. 22). Ideally, you should declare that your system or your decision is automated, and provide a way for the user in involve a human (such as a human-mediated appeals process; see below under 'Appealable').  
+If your system doesn't involve human input, you should also be open about that. In some jurisdictions, this is a legislative requirement. For example, under the EU General Data Protection Regulation, EU data subjects must be informed where they will be subject to automated decision-making (Art. 22). Ideally, you should declare that your system or your decision is automated, and provide a way for the user in involve a human (such as a human-mediated appeals process; see below under 'Appealable').  
 
 Failure to be transparent will compromise public trust in the system.
 
@@ -70,9 +70,7 @@ MIT Technology Review, _Can you make AI fairer than a judge? Play our courtroom 
 
 _Inherent Trade-Offs in the Fair Determination of Risk Scores_, Jon Kleinberg, Sendhil Mullainathan, Manish Raghavan [link](https://arxiv.org/pdf/1609.05807.pdf)
 
-##Regulation
-
-###Regulation
+## Regulation
 
 Some jurisdictions are now moving to regulate the use of automated decision making.
 
