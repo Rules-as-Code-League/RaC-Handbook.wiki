@@ -21,3 +21,8 @@ If your ruleset is not too complex, the policy owner or SME can write the tests 
 # Modelling using coded rules
 
 [tba]
+
+Read more:
+
+Regan Meloche at Code for Canada has been experimenting with Rules as Code enabled policy modelling: 
+[Introducing the Policy Difference Engine](https://reganmeloche.medium.com/introducing-the-policy-difference-engine-1114cc444a84) 28 November 2020
