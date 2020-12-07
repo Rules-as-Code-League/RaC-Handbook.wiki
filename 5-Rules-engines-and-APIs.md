@@ -1,6 +1,15 @@
 # What is a Rules Engine?
 
-A ‘rules engine’ or ‘logic engine’ is a piece of software that holds coded rules and makes them available for use. For example, a service could connect to a rule engine via an API to consume the relevant rules to deliver the service. 
+A ‘rules engine’ or ‘logic engine’ is a piece of software that applies a 'rule base' to facts or inputs, and conducts logical reasoning. 
+
+A 'rule base' is a collection of rules and facts that can be consumed by a rules engine. 
+
+In summary, a rules engine answers queries, which are usually questions in the form of "is this true" have regard to a specific rule and fact, or "with regard to what data in the rule base is this true"? 
+
+For example, if a person is eligible for a rebate if they are 18 years of age are older, the question might be "is the person eligible for a rebate?", if the person is over the age of 18. This could be expressed (in pseudocode) as follows:
+Person is eligible = TRUE
+IF
+Person is at least 18 years of age = TRUE  
 
 # Rules Engine options
 The following rules engines have been identified as potentially useful for Rules As Code:
