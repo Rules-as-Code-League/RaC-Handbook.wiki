@@ -27,7 +27,7 @@ then the test suite might look as follows:
 
 If you have a complex calculation - such as a calculation that depends on numerous variables - writing tests manually may become time consuming. You should consider automating the creation of your test suite
 
-###Tools:
+### Tools:
 
 TJ Harrop has built an an [OpenFisca test generator](https://github.com/tjharrop/array-of-arrays-combinations-generator), which can be used to quickly generate test suits for OpenFisca by running through all permutations of the variables. You may wish to name each test manually for ease of reference.
 
@@ -41,7 +41,7 @@ A rules as code approach offers the opportunity to conduct more efficient policy
 
 Once the rule base has been coded, and you have developed an interface, you can model different outcomes by changing the rules and assessing the resulting impacts. 
 
-Examples:
+### Examples:
 
 [Mes Aides](https://beta.gouv.fr/startups/mes-aides): A Rules as Code-enabled policy simulator developed by the French Government.
 
