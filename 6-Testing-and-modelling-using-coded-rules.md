@@ -6,16 +6,17 @@ In the context of coded rules, a ‘test’ is:
 * a description of a scenario with given inputs, and 
 * what the expected output(s) should be.
 
-That is, what we are seeking to test is whether your rules work in the that you intended - that the coded rules and the system preserve the _policy intent_ of the rules.
+That is, what we are seeking to test is whether your rules work as you intended - that the coded rules and the system preserve the _policy intent_ of the rules.
 
 With coded rules, it is possible to generate a suite of tests - every possible scenario and every possible correct outcome, and then run all scenarios to see if there are bugs or flaws in the rules or the system. Both the generation of the test suite and the running of tests can be automated. This allows us to not only quickly find flaws, but to demonstrate the validity and accuracy of the coded rules.
 
 ## How to generate test suites
 
-If your ruleset is not too complex, the policy owner or SME can write the tests - setting out each possible scenario, the inputs, and the correct outcomes given those inputs. This can be done in a spreadsheet, having regard to the possible inputs. 
+If your ruleset is not too complex, the policy owner or SME can write the tests - setting out each possible scenario, the inputs, and the correct outcomes given those inputs. This can be done for example in a spreadsheet, having regard to the possible inputs. 
 
 For example, if you have a fuel rebate where an application is eligible if:
--they are over 18 years of age 
+
+- they are over 18 years of age 
 AND 
 - live in a rural area 
 AND
@@ -24,11 +25,11 @@ then the test suite might look as follows:
 
 ![A spreadsheet setting out an example of a test suite.](https://i.imgur.com/2c4k5Ko.png)
 
+If you have a complex calculation - such as a calculation that depends on numerous various - writing tests manually may become time consuming. You should consider automating the creation of your test suite
+
 ###Tools:
 
-TJ Harrop has built an an [OpenFisca test generator](https://github.com/tjharrop/array-of-arrays-combinations-generator), which can be used to quickly generate test suits for OpenFisca by running through all permutations of the variables.
-
-You may wish to name each test manually for ease of reference.
+TJ Harrop has built an an [OpenFisca test generator](https://github.com/tjharrop/array-of-arrays-combinations-generator), which can be used to quickly generate test suits for OpenFisca by running through all permutations of the variables. You may wish to name each test manually for ease of reference.
 
 ## How to automate testing
 
