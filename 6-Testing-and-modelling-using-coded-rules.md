@@ -25,7 +25,7 @@ then the test suite might look as follows:
 
 ![A spreadsheet setting out an example of a test suite.](https://i.imgur.com/2c4k5Ko.png)
 
-If you have a complex calculation - such as a calculation that depends on numerous various - writing tests manually may become time consuming. You should consider automating the creation of your test suite
+If you have a complex calculation - such as a calculation that depends on numerous variables - writing tests manually may become time consuming. You should consider automating the creation of your test suite
 
 ###Tools:
 
@@ -43,7 +43,7 @@ Once the rule base has been coded, and you have developed an interface, you can 
 
 Examples:
 
-[Mes Aides](https://beta.gouv.fr/startups/mes-aides): A rules as code-enabled policy simulator developed by the French Government.
+[Mes Aides](https://beta.gouv.fr/startups/mes-aides): A Rules as Code-enabled policy simulator developed by the French Government.
 
-Regan Meloche at Code for Canada has been experimenting with Rules as Code enabled policy modelling: 
+Regan Meloche at Code for Canada has been experimenting with Rules as Code-enabled policy modelling: 
 [Introducing the Policy Difference Engine](https://reganmeloche.medium.com/introducing-the-policy-difference-engine-1114cc444a84) 28 November 2020
