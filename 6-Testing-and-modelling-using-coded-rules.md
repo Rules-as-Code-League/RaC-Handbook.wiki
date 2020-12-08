@@ -22,7 +22,7 @@ AND
 - and own a car
 then the test suite might look as follows:
 
-![A spreadsheet setting out an example of a test suite.](https://imgur.com/a/eWSeQqu)
+![A spreadsheet setting out an example of a test suite.](https://i.imgur.com/2c4k5Ko.png)
 
 ###Tools:
 
