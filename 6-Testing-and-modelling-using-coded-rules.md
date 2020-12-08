@@ -12,7 +12,17 @@ With coded rules, it is possible to generate a suite of tests - every possible s
 
 ## How to generate test suites
 
-If your ruleset is not too complex, the policy owner or SME can write the tests - setting out each possible scenario, the inputs, and the correct outcomes given those inputs. This can be done in a spreadsheet, having regard to the possible inputs. [How can we illustrate this?]
+If your ruleset is not too complex, the policy owner or SME can write the tests - setting out each possible scenario, the inputs, and the correct outcomes given those inputs. This can be done in a spreadsheet, having regard to the possible inputs. 
+
+For example, if you have a fuel rebate where an application is eligible if:
+-they are over 18 years of age 
+AND 
+- live in a rural area 
+AND
+- and own a car
+then the test suite might look as follows:
+
+![A spreadsheet setting out an example of a test suite.](https://imgur.com/2c4k5Ko)
 
 ###Tools:
 
