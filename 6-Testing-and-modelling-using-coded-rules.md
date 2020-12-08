@@ -14,15 +14,25 @@ With coded rules, it is possible to generate a suite of tests - every possible s
 
 If your ruleset is not too complex, the policy owner or SME can write the tests - setting out each possible scenario, the inputs, and the correct outcomes given those inputs. This can be done in a spreadsheet, having regard to the possible inputs. [How can we illustrate this?]
 
+###Tools:
+
+TJ Harrop has built an an [OpenFisca test generator](https://github.com/tjharrop/array-of-arrays-combinations-generator), which can be used to quickly generate test suits for OpenFisca by running through all permutations of the variables.
+
+You may wish to name each test manually for ease of reference.
+
 ## How to automate testing
 
 [tba]
 
 # Modelling using coded rules
 
-[tba]
+A rules as code approach offers the opportunity to conduct more efficient policy modelling. 
 
-Read more:
+Once the rule base has been coded, and you have developed an interface, you can model different outcomes by changing the rules and assessing the resulting impacts. 
+
+Examples:
+
+[Mes Aides](https://beta.gouv.fr/startups/mes-aides): A rules as code-enabled policy simulator developed by the French Government.
 
 Regan Meloche at Code for Canada has been experimenting with Rules as Code enabled policy modelling: 
 [Introducing the Policy Difference Engine](https://reganmeloche.medium.com/introducing-the-policy-difference-engine-1114cc444a84) 28 November 2020
