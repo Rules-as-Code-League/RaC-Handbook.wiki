@@ -23,7 +23,7 @@ AND
 - and own a car
 then the test suite might look as follows:
 
-![A spreadsheet setting out an example of a test suite.](https://i.imgur.com/2c4k5Ko.png)
+![A spreadsheet setting out an example of a test suite.](https://i.imgur.com/Ce8dNdK.png)
 
 If you have a complex calculation - such as a calculation that depends on numerous variables - writing tests manually may become time consuming. You should consider automating the creation of your test suite
 
