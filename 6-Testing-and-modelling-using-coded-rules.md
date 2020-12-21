@@ -39,7 +39,7 @@ TJ Harrop has built an an [OpenFisca test generator](https://github.com/tjharrop
 
 A rules as code approach offers the opportunity to conduct more efficient policy modelling. 
 
-Once the rule base has been coded, and you have developed an interface, you can model different outcomes by changing the rules and assessing the resulting impacts. 
+Once the rule base has been coded, and you have developed an interface, you can quickly and efficiently model different outcomes by just modifying the rules and considering the resulting impacts. 
 
 ### Examples:
 
