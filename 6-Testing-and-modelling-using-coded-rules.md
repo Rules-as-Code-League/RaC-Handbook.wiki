@@ -43,7 +43,7 @@ Once the rule base has been coded, and you have developed an interface, you can 
 
 ### Examples:
 
-[Mes Aides](https://beta.gouv.fr/startups/mes-aides): A Rules as Code-enabled policy simulator developed by the French Government.
+[Mes Aides](https://mes-aides.org/): A Rules as Code-enabled benefits and entitlements simulator, originally developed by the French Government and now run as a community project.
 
 Regan Meloche at Code for Canada has been experimenting with Rules as Code-enabled policy modelling: 
 [Introducing the Policy Difference Engine](https://reganmeloche.medium.com/introducing-the-policy-difference-engine-1114cc444a84) 28 November 2020
