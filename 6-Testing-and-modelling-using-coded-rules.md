@@ -8,11 +8,13 @@ In the context of coded rules, a ‘test’ is:
 
 That is, what we are seeking to test is whether your rules work as you intended - that the coded rules and the system preserve the _policy intent_ of the rules.
 
-With coded rules, it is possible to generate a suite of tests - every possible scenario and every possible correct outcome, and then run all scenarios to see if there are bugs or flaws in the rules or the system. Both the generation of the test suite and the running of tests can be automated. This allows us to not only quickly find flaws, but to demonstrate the validity and accuracy of the coded rules.
+If rulesets are coded, this opens up the opportunity to automate testing, or create tools to make testing easier. 
+
+With respect to automated testing, depending on the kind of ruleset, it is possible to generate a suite of tests - every possible scenario and every possible correct outcome, and then run all scenarios to see if there are bugs or flaws in the rules or the system. Both the generation of the test suite and the running of tests can be automated. This allows us to not only quickly find flaws, but to demonstrate the validity and accuracy of the coded rules.
 
 **Example:**
 
-On 2 February 2021, Austlii [coded](http://austlii.community/wiki/DataLex/MandatoryBargainingCodeKB) the [Treasury Laws Amendment (News Media and Digital Platforms Mandatory Bargaining Code) Bill 2020](https://www.legislation.gov.au/Details/C2020B00190) and created a [tool](http://beta.datalex.org/app/consultation?rulebase=http%3A%2F%2Faustlii.community%2Ffoswiki%2FDataLex%2FMandatoryBargainingCodeKB) using their [DataLex platform](http://austlii.community/foswiki/DataLex/WebHome) to let users apply and test the draft code.
+On 2 February 2021, Austlii [coded](http://austlii.community/wiki/DataLex/MandatoryBargainingCodeKB) the [Treasury Laws Amendment (News Media and Digital Platforms Mandatory Bargaining Code) Bill 2020](https://www.legislation.gov.au/Details/C2020B00190) and created a [tool](http://beta.datalex.org/app/consultation?rulebase=http%3A%2F%2Faustlii.community%2Ffoswiki%2FDataLex%2FMandatoryBargainingCodeKB) using their [DataLex platform](http://austlii.community/foswiki/DataLex/WebHome) to let users apply and test the draft code and in particular determine if a media organisation has standing to participate in the bargaining process set out in the code.
 
 ## How to generate test suites
 
