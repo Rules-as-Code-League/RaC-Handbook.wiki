@@ -10,6 +10,10 @@ That is, what we are seeking to test is whether your rules work as you intended 
 
 With coded rules, it is possible to generate a suite of tests - every possible scenario and every possible correct outcome, and then run all scenarios to see if there are bugs or flaws in the rules or the system. Both the generation of the test suite and the running of tests can be automated. This allows us to not only quickly find flaws, but to demonstrate the validity and accuracy of the coded rules.
 
+**Example:**
+
+On 2 February 2021, Austlii [coded](http://austlii.community/wiki/DataLex/MandatoryBargainingCodeKB) the [Treasury Laws Amendment (News Media and Digital Platforms Mandatory Bargaining Code) Bill 2020](https://www.legislation.gov.au/Details/C2020B00190) and created a [tool](http://beta.datalex.org/app/consultation?rulebase=http%3A%2F%2Faustlii.community%2Ffoswiki%2FDataLex%2FMandatoryBargainingCodeKB) using their [DataLex platform](http://austlii.community/foswiki/DataLex/WebHome) to let users apply and test the draft code.
+
 ## How to generate test suites
 
 If your ruleset is not too complex, the policy owner or SME can write the tests - setting out each possible scenario, the inputs, and the correct outcomes given those inputs. This can be done in a spreadsheet format, having regard to the possible inputs. 
