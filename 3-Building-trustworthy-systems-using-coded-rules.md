@@ -17,6 +17,8 @@ When we write laws, those laws are published and publicly accessible. The same s
 
 This is one reason why open systems like OpenFisca are popular for Rules as Code projects.
 
+Failure to provide transparency of the rules - specifically, to make the coded rules accessible independent of the system that implements them - can contribute to adverse results if there is a flaw in the coding of the rules or the system. For example, in 2021, it was reported that a 'software bug' in inmate management software being used by the Arizona Department of Corrections led to [hundreds of inmates being incarcerated longer than their sentence required](https://kjzz.org/content/1660988/whistleblowers-software-bug-keeping-hundreds-inmates-arizona-prisons-beyond-release) because the software could not interpret a 2019 amendment to sentencing laws. As the coded rules were not publicly viewable, this issue only came to light as a result of whistleblower action.
+
 ### If you automate decision-making, that should be clear
 If your system doesn't involve human input, you should also be open about that. Ideally, you should declare that your system or your decision is automated, and provide a way for the user in involve a human (such as a human-mediated appeals process; see below under 'Appealable').  
 
