@@ -1,4 +1,6 @@
-Welcome to the RaC-Handbook wiki!
+# Welcome to the Rules as Code Handbook
+
+***
 
 # What is 'Rules as Code'?
 
