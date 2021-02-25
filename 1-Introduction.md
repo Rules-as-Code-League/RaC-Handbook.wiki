@@ -2,11 +2,19 @@ Welcome to the RaC-Handbook wiki!
 
 # What is 'Rules as Code'?
 
-The process of drafting rules in legislation, regulation, and policy in machine-consumable languages (code) so they can be read and used by computers.
+Rules as Code is an overarching term that applies to the process of drafting rules in legislation, regulation, and policy in both human and machine-consumable languages (code) so they can be read and used by computers.
 
-Existing rules that are in text - such as laws - will need to be translated. 
+Rules as Code is not a specific technology. Rather, it is an _approach_ to creating better, machine consumable rulesets, with the objective of enabling the automated or semi-automated application of rules in a way that provides:
+* better services that help users understand and apply laws, and
+* more transparency, traceability and auditability in how rules are applied.
 
-However, future rules can be simultaneously drafted and published in human readable text and machine-readable code for better results.
+The Rules as Code approach leverages existing technologies such as programming languages, rules parsing platforms and software, APIs (applied programming interfaces), expert business systems, and web design.
+
+Ideally, a Rules as Code approach encompasses the simultaneous co-drafting of the human-readable and machine-readable versions of the ruleset, to enable the alignment of the intent of policy drafters and the logical constraints of coding. These two versions can then be published together. 
+
+However, given that most current laws and other rules are only published in human languages, there will necessarily be many Rules as Code projects that begin with a translation process, rather than a co-drafting approach.
+
+"RaC does not simply aim to improve or enhance what already exists. Rather, RaC envisions a fundamental transformation of the rulemaking process itself and of the application, interpretation, review and revision of the rules it generates." Cracking The Code - Rulemaking for Humans and Machines - p16, OPSI 2020.
 
 # Who is this for?
 
@@ -15,6 +23,7 @@ This handbook focuses on the needs and roles of governments and the public secto
 However, if you're in the private sector and looking to code rules for use by business systems, you may still find some useful advice here.
 
 # So what is this thing?
-This handbook is a collaborative effort by Rules as Code teams around the world to centralise our knowledge, and make it easier for others to test and adopt rules as code solutions.
+
+This handbook is a collaborative effort by Rules as Code teams around the world to centralise our knowledge, and make it easier for others to test and adopt Rules as Code solutions.
 
 This is an emerging discipline, and it's evolving rapidly. A paper textbook would be out of date before it was printed. That's why we've gone with a wiki - a living document that can be updated as we learn how to do Rules as Code better and more efficiently.
