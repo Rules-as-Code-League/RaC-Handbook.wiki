@@ -14,7 +14,7 @@ Ideally, a Rules as Code approach encompasses the simultaneous co-drafting of th
 
 However, given that most current laws and other rules are only published in human languages, there will necessarily be many Rules as Code projects that begin with a translation process, rather than a co-drafting approach.
 
-"RaC does not simply aim to improve or enhance what already exists. Rather, RaC envisions a fundamental transformation of the rulemaking process itself and of the application, interpretation, review and revision of the rules it generates." Cracking The Code - Rulemaking for Humans and Machines - p16, OPSI 2020.
+> _"RaC does not simply aim to improve or enhance what already exists. Rather, RaC envisions a fundamental transformation of the rulemaking process itself and of the application, interpretation, review and revision of the rules it generates._" [Cracking The Code - Rulemaking for Humans and Machines](https://www.oecd-ilibrary.org/governance/cracking-the-code_3afe6ba5-en) - p16, OPSI 2020.
 
 # Who is this for?
 
