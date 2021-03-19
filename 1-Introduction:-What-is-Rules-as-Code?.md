@@ -4,13 +4,11 @@
 
 # What is 'Rules as Code'?
 
-Rules as Code is an overarching term that applies to the process of drafting and publishing rules in legislation, regulation, and policy in both human and machine-consumable languages (code) so they can be read and used by computers.
-
-Rules as Code is not a specific technology. Rather, it is an _approach_ to creating better, machine consumable rulesets, with the objective of enabling the automated or semi-automated application of rules in a way that provides:
-* better services that help users understand and apply laws, and
+Rules as Code is not a specific technology. Rather, it is an _approach_ to creating and delivering better, machine consumable rulesets, with the objective of enabling the automated or semi-automated application of rules in a way that provides:
+* better services that help users understand and apply laws, more easily and effectively
 * more transparency, traceability and auditability in how rules are applied.
 
-The Rules as Code approach leverages existing technologies such as programming languages, rules parsing platforms and software, APIs (applied programming interfaces), expert business systems, and web design.
+A central part of Rules as Code is the process of drafting and publishing rules in legislation, regulation, and policy in both human and machine-consumable languages (code) so they can be read and used by computers. However, the Rules as Code approach leverages existing technologies such as programming languages, rules parsing platforms and software, APIs (applied programming interfaces), expert business systems, and web design.
 
 Ideally, a Rules as Code approach encompasses the simultaneous co-drafting of the human-readable and machine-readable versions of the ruleset, to enable the alignment of the intent of policy drafters and the logical constraints of coding. These two versions can then be published together. 
 
