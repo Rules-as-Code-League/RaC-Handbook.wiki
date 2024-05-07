@@ -44,7 +44,7 @@ Closely associated with rules engines are ontology management systems:
 
 The Object Management Group champions a number of standards which may be relevant:
 - SBVR
-- DMN
+- DMN (note an [attempt to simplify experimentation with DMN](https://github.com/verbman/dmngine) in vscode)
 - BPMN
 
 Other standards for rules include:
